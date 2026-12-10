@@ -6,6 +6,19 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <link>https://github.com/tuzilj1/networkscanner-releases</link>
     <language>en</language>
     <item>
+      <title>Version 1.1.1</title>
+      <pubDate>Thu, 10 Dec 2026 12:05:44 GMT</pubDate>
+      <sparkle:version>368</sparkle:version>
+      <sparkle:shortVersionString>1.1.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<h3>Fixed</h3>
+<ul>
+<li>A full-tunnel VPN (e.g. WireGuard with only its own /32 address and routes 0/1 + 128/1) no longer disappears from the range menu next to the CIDR field. Every VPN interface now has its own section: a full tunnel shows the note "All traffic goes through the VPN (full tunnel) – type the remote network range into the field" and offers the /24 around the VPN address as an estimate (not prefilled; omitted when it overlaps another interface's subnet, another VPN's route, or a more specific route of another interface such as a static route via a LAN gateway, and the routing check at scan start still has the final word); a full tunnel whose only offer is the point-to-point peer also asks for the remote network range; a VPN with no routes explains that no network route goes through it. The estimate counts as the VPN's range in the interface scope of the scan table under the same rule. A scoped default route (<code>RTF_IFSCOPE</code>, installed by configd for every VPN service) no longer marks a split-tunnel VPN as a full tunnel.</li>
+<li>The hint for an empty CIDR field on a non-Tailscale VPN no longer mentions tailnet devices; it asks for the remote network range instead, and mentions the menu only when the VPN's section offers something to choose. The sidebar row of a full-tunnel VPN says "full tunnel".</li>
+</ul>]]></description>
+      <enclosure url="https://github.com/tuzilj1/networkscanner-releases/releases/download/v1.1.1/NetworkScanner-1.1.1.zip" length="23181975" type="application/octet-stream" sparkle:edSignature="Yzl7XijGu44LMiXAcJqBA+hFWBnvqhBAN0sfE0dWXPkrmp3DM/5MA0eCPfqdUgM28aYnpIh2ADRGE6z0fIt7DA=="></enclosure>
+    </item>
+    <item>
       <title>Version 1.1.0</title>
       <pubDate>Thu, 10 Dec 2026 09:18:25 GMT</pubDate>
       <sparkle:version>366</sparkle:version>
@@ -122,6 +135,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: kKTw9MsOdfVBY6lT+T0gXEQTJYl/PZwG2RU2pNHKA3C6jXWRwbe8BzQ4Wq5CwVfW9kG0TGIpbEgwgT2lVb7OCQ==
-length: 41211
+edSignature: QeCU5L2qVYbfdmFBmDrHs7Vxzj79uTK+BE3Piz3WMmzTjq3urIxdbqhaUY15lkUbyYpAjWl1p/TmCfIumliKBg==
+length: 43208
 -->

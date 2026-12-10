@@ -1,0 +1,19 @@
+{
+  "build": "368",
+  "edSignature": "Yzl7XijGu44LMiXAcJqBA+hFWBnvqhBAN0sfE0dWXPkrmp3DM/5MA0eCPfqdUgM28aYnpIh2ADRGE6z0fIt7DA==",
+  "feedURL": "https://raw.githubusercontent.com/tuzilj1/networkscanner-releases/main/appcast.xml",
+  "file": "NetworkScanner-1.1.1.zip",
+  "length": 23181975,
+  "minimumSystemVersion": "27.0",
+  "notes": {
+    "html": "notes-1.1.1.html",
+    "md": "notes-1.1.1.md"
+  },
+  "publicEDKey": "Khd5pJdCtT+82nJ2AUCA3rJSO7jt6ar5exj/xHH3PT8=",
+  "sha256": "728e03293bd1ce2e9dab84a06cb19078cef2f3493100aedd2fe5c7fbc013a35a",
+  "sourceCommit": "bb082daab0f95536d1e48561ff2bbcb41219b293",
+  "teamID": "D3JW4MR755",
+  "testFeed": false,
+  "url": "https://github.com/tuzilj1/networkscanner-releases/releases/download/v1.1.1/NetworkScanner-1.1.1.zip",
+  "version": "1.1.1"
+}
