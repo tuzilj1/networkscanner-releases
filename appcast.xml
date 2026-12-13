@@ -6,6 +6,19 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <link>https://github.com/tuzilj1/networkscanner-releases</link>
     <language>en</language>
     <item>
+      <title>Version 1.2.0</title>
+      <pubDate>Sun, 13 Dec 2026 12:09:58 GMT</pubDate>
+      <sparkle:version>370</sparkle:version>
+      <sparkle:shortVersionString>1.2.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<h3>Added</h3>
+<ul>
+<li>Favorite devices: keep an eye on a handful of IP addresses (IPv4 or IPv6) whether they respond. A favorite is not tied to an interface (the route follows the routing table, so it can be behind a router or VPN) and has one or more checks: ping (ICMP), TCP connect to a port (connect and close, nothing is sent) and UDP services with a read-only protocol query (DNS, NTP, NetBIOS, SNMP, SSDP, KNXnet/IP, mDNS, BACnet, HelvarNet; frames go through the read-only allowlist). Checks run every 2–60 s (default 5 s) while the app runs, also in menu-bar-only mode, with at most one packet per check and interval. A device becomes "Not responding" only after 3 failed rounds in a row and "Reachable" again after 2 good rounds; a notification is sent on both transitions (can be turned off per device). The menu bar popover shows a Favorites section with a 10-minute availability sparkline and the last response time; an expanded row shows the response-time chart, availability, min/avg/max and the state of each check. The main window lists favorites in the sidebar with a detail view; Settings › Favorites adds, edits, reorders and removes them. A scanned device can be added with the star in the popover or with "Add to Favorites" in its action menu. Monitoring can be paused per device (the device stays in the list, nothing is sent to it). History is kept in memory only (10 minutes).</li>
+<li>History tab of the inspector: a chart of the device's availability in saved scans (no extra network traffic).</li>
+</ul>]]></description>
+      <enclosure url="https://github.com/tuzilj1/networkscanner-releases/releases/download/v1.2.0/NetworkScanner-1.2.0.zip" length="23462682" type="application/octet-stream" sparkle:edSignature="wJ8Q68AHVZwJ5eCjMYTpRKo5f78xDJ/UTwilyyDwEsfIu6yK3L583ku19V0y+jo7Qi8OK1vYCEesKCKbBHP8BQ=="></enclosure>
+    </item>
+    <item>
       <title>Version 1.1.1</title>
       <pubDate>Thu, 10 Dec 2026 12:05:44 GMT</pubDate>
       <sparkle:version>368</sparkle:version>
@@ -135,6 +148,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: QeCU5L2qVYbfdmFBmDrHs7Vxzj79uTK+BE3Piz3WMmzTjq3urIxdbqhaUY15lkUbyYpAjWl1p/TmCfIumliKBg==
-length: 43208
+edSignature: bmkPaWFLuy8pDyJr5kiIzhhYtEbWHryK63W8dbGEFvxFeeLjX55OarIuSFsMLdlwZmcnrDw0Azgorsv3TDS8DQ==
+length: 45388
 -->
