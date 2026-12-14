@@ -6,6 +6,18 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <link>https://github.com/tuzilj1/networkscanner-releases</link>
     <language>en</language>
     <item>
+      <title>Version 1.2.1</title>
+      <pubDate>Mon, 14 Dec 2026 06:51:29 GMT</pubDate>
+      <sparkle:version>372</sparkle:version>
+      <sparkle:shortVersionString>1.2.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<h3>Fixed</h3>
+<ul>
+<li>Settings tabs that do not fit into the toolbar (e.g. Data and Advanced in Czech) can be selected again from the toolbar overflow menu (»); they were shown there disabled.</li>
+</ul>]]></description>
+      <enclosure url="https://github.com/tuzilj1/networkscanner-releases/releases/download/v1.2.1/NetworkScanner-1.2.1.zip" length="23470462" type="application/octet-stream" sparkle:edSignature="mYaY/WYaOmZMiMj+4l9X8gyaD+eNOMzoavtO612u5Wcs58RqGGjLqzR7Zl7dJUYnV1WLFbydzpsbevp3iPR1CQ=="></enclosure>
+    </item>
+    <item>
       <title>Version 1.2.0</title>
       <pubDate>Sun, 13 Dec 2026 12:09:58 GMT</pubDate>
       <sparkle:version>370</sparkle:version>
@@ -148,6 +160,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: bmkPaWFLuy8pDyJr5kiIzhhYtEbWHryK63W8dbGEFvxFeeLjX55OarIuSFsMLdlwZmcnrDw0Azgorsv3TDS8DQ==
-length: 45388
+edSignature: Tl6KyV6u5iglpdkIoe3ZtJM1bWTi+NCGeNP8unOWeJs581d2a5L1Q0DpBp8LtUx5b/lLHnnhnQlxe+oRV0IyAQ==
+length: 46237
 -->
